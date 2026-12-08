@@ -1,14 +1,14 @@
 {
-  "version": "1.1.0",
-  "notes": "Agora o Volt se atualiza sozinho pelo GitHub: avisa quando tem versão nova, baixa, confere e reinicia já atualizado.",
+  "version": "1.2.0",
+  "notes": "Novidades: compartilhamento de tela, supressão de ruído com IA (adeus ventilador), banner e foto em GIF animado, selos no perfil, seu computador no perfil, cartões novos, painel de administração e atualização na tela Sobre.",
   "electron": "33.4.11",
   "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v1.1.0/app.asar",
-      "sha256": "1958937a3457c9e4f2bdc1bc043171cf1a5a8d95145684d3dbff430ed8efe272",
-      "size": 683781
+      "url": "v1.2.0/app.asar",
+      "sha256": "77ba101bff56b087bc325abdafd65e0935e701ffe8c27bb5f53ffcc0c49e3f04",
+      "size": 1201796
     }
   ]
 }
