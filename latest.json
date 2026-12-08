@@ -1,14 +1,14 @@
 {
-  "version": "1.4.3",
-  "notes": "Novidades a cada atualização, histórico de versões, releases no GitHub e a insígnia do Criador volta para o dono mesmo depois de trocar o @.",
+  "version": "1.5.0",
+  "notes": "Cargos com poderes (Dono, Admin, Moderador) e insígnias animadas, cartão de perfil novo, Ajustes em cartões e Desligar tudo desligando também o Radmin VPN.",
   "electron": "33.4.11",
   "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v1.4.3/app.asar",
-      "sha256": "9bf09725720b9ff9437b059fe49aedd1f462f8d82e036afe4903337c642cd088",
-      "size": 1485204
+      "url": "v1.5.0/app.asar",
+      "sha256": "8eec02d6221fe9db09e48f26a8f000363605505373f76ee743845c98862b6c9b",
+      "size": 1512875
     }
   ]
 }
