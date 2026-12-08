@@ -2,6 +2,27 @@
 
 O que mudou em cada versão. A mais nova fica no topo.
 
+## Volt 1.5.0 · Cargos, cartões e perfil enxuto
+
+_8 de dezembro de 2026_
+
+**Novidades**
+- Cargos com poderes: Dono do servidor, Admin e Moderador, cada um com a sua insígnia animada.
+- Moderadores apagam mensagens nos grupos, tiram da chamada, desconectam e bloqueiam membros comuns.
+- Quem hospeda um servidor vira o Dono dele, e a insígnia de Dono aparece primeiro no cartão de perfil.
+- Cartão de perfil novo: nome, insígnias, coleção de jogos, placa de vídeo, memória e o mês em que entrou no Volt.
+- "Desligar tudo" desliga o servidor e o Radmin VPN por completo, e dá para ligar e desligar o Radmin sem o Windows pedir permissão toda vez.
+
+**Melhorias**
+- Perfil, Voz e áudio, Geral e as outras telas dos Ajustes agora usam os cartões no estilo de "Seu computador", que mudam com o tema.
+- Perfil mais limpo, sem informação repetida.
+- Na lista de membros, quem criou o grupo tem uma insígnia própria, diferente da coroa de Dono do servidor.
+- O status (Disponível, Ausente…) saiu do cartão de perfil e fica só como bolinha nas listas.
+
+**Correções de bugs**
+- Duas coroas iguais na lista de membros para quem é dono do servidor e do grupo.
+- Criador do Volt, Admin e Moderador não aparecem mais como insígnias automáticas.
+
 ## Volt 1.4.3 · Sua coroa vai junto com você
 
 _8 de dezembro de 2026_
