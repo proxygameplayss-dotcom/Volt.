@@ -1,14 +1,14 @@
 {
-  "version": "1.4.0",
-  "notes": "Botão do servidor clicável (liga o Radmin e o servidor), Radmin em tempo real, entrar no Volt mesmo com o servidor fechado, arquivos de até 2 GB, mural de jogos, insígnias novas (com a exclusiva do criador) e estilo do nome com fontes e cores.",
+  "version": "1.4.1",
+  "notes": "Atualização automática refeita no mesmo esquema do Vault (janela de comando que troca o arquivo e abre o Volt de novo).",
   "electron": "33.4.11",
   "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v1.4.0/app.asar",
-      "sha256": "fc22b5947153ae7e8f146ca72e3d221f13d95a56c9eaf3807cfa43bfd467d360",
-      "size": 1460742
+      "url": "v1.4.1/app.asar",
+      "sha256": "751f15b3ad22b58371d6f304af069042fb56e345a7a081adf93e4bd81304147f",
+      "size": 1460276
     }
   ]
 }
