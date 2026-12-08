@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1",
-  "notes": "Atualização automática refeita no mesmo esquema do Vault (janela de comando que troca o arquivo e abre o Volt de novo).",
+  "version": "1.4.2",
+  "notes": "Tudo liberado para o dono, insígnia do Criador animada, mural com Steam, Xbox, Microsoft Store, GOG e Battle.net (com as lojas de cada jogo e capas salvas no servidor) e botão para ligar e desligar o Radmin VPN por completo.",
   "electron": "33.4.11",
   "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v1.4.1/app.asar",
-      "sha256": "751f15b3ad22b58371d6f304af069042fb56e345a7a081adf93e4bd81304147f",
-      "size": 1460276
+      "url": "v1.4.2/app.asar",
+      "sha256": "13f48bb6fbfff19810838d1559457fe53de7a549a0b8fd97538410b8f7dcf506",
+      "size": 1474107
     }
   ]
 }
