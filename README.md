@@ -6,4 +6,4 @@ O próprio Volt procura versões novas aqui (`latest.json`), baixa só o pacote 
 
 Para instalar pela primeira vez, baixe o `Volt-Setup-x.y.z.exe` da versão mais recente em **Releases**.
 
-Versão atual: **1.2.0**
+Versão atual: **1.3.0**

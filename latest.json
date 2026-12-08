@@ -1,14 +1,14 @@
 {
-  "version": "1.2.0",
-  "notes": "Novidades: compartilhamento de tela, supressão de ruído com IA (adeus ventilador), banner e foto em GIF animado, selos no perfil, seu computador no perfil, cartões novos, painel de administração e atualização na tela Sobre.",
+  "version": "1.3.0",
+  "notes": "Supressão de ruído com IA consertada, Volt bem mais leve (quase 0% de CPU parado), animação de abertura com trovão, atualização automática com janela de progresso e correção do erro da bandeja.",
   "electron": "33.4.11",
   "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
   "files": [
     {
       "path": "resources/app.asar",
-      "url": "v1.2.0/app.asar",
-      "sha256": "77ba101bff56b087bc325abdafd65e0935e701ffe8c27bb5f53ffcc0c49e3f04",
-      "size": 1201796
+      "url": "v1.3.0/app.asar",
+      "sha256": "46a04f0a9de7494fc6875c1585b0fdfe11488b606a43a5488711df6ba53bbdf8",
+      "size": 1214865
     }
   ]
 }
