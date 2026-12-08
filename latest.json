@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "notes": "Agora o Volt se atualiza sozinho pelo GitHub: avisa quando tem versão nova, baixa, confere e reinicia já atualizado.",
+  "electron": "33.4.11",
+  "installer": "https://github.com/proxygameplayss-dotcom/Volt./releases/latest",
+  "files": [
+    {
+      "path": "resources/app.asar",
+      "url": "v1.1.0/app.asar",
+      "sha256": "1958937a3457c9e4f2bdc1bc043171cf1a5a8d95145684d3dbff430ed8efe272",
+      "size": 683781
+    }
+  ]
+}
